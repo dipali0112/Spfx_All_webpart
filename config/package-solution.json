@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "hr-assistant-ai-client-side-solution",
+    "id": "4041e653-0e5b-489e-9958-8d50ab29ea49",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.21.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "hrAssistantAi description"
+      },
+      "longDescription": {
+        "default": "hrAssistantAi description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "hr-assistant-ai Feature",
+        "description": "The feature that activates elements of the hr-assistant-ai solution.",
+        "id": "248d91ef-fbcd-49ba-aaa5-895489371bff",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/hr-assistant-ai.sppkg"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "hr-assistant-aiwp-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/hrAssistantAiwp/HrAssistantAiwpWebPart.js",
+          "manifest": "./src/webparts/hrAssistantAiwp/HrAssistantAiwpWebPart.manifest.json"
+        }
+      ]
+    },
+    "hr-announcements-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/hrAnnouncements/HrAnnouncementsWebPart.js",
+          "manifest": "./src/webparts/hrAnnouncements/HrAnnouncementsWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "HrAssistantAiwpWebPartStrings": "lib/webparts/hrAssistantAiwp/loc/{locale}.js",
+    "HrAnnouncementsWebPartStrings": "lib/webparts/hrAnnouncements/loc/{locale}.js"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": false,
+    "nodeVersion": "18.20.8",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "hr-assistant-ai",
+    "libraryId": "4041e653-0e5b-489e-9958-8d50ab29ea49",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "hrAssistantAi",
+    "solutionShortDescription": "hrAssistantAi description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}
